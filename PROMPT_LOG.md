@@ -79,3 +79,11 @@
 > https://github.com/bf2598/limitless-calculus.git
 
 **What we achieved:** Connected the project to its public GitHub repository, ready to upload the `main` branch there.
+
+## 11. Wrap up (2026-12-12)
+
+**Prompt:**
+
+> were done
+
+**What we achieved:** Wrote `README.md` with a Getting Started section, a full feature list and a project summary. Checked GitHub and found that nothing had been uploaded yet: GitHub Desktop had created a separate, empty repository in a `Limitless Calculus` folder inside the project. That folder was left out of the project's saved files.
