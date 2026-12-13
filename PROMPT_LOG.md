@@ -87,3 +87,11 @@
 > were done
 
 **What we achieved:** Wrote `README.md` with a Getting Started section, a full feature list and a project summary. Checked GitHub and found that nothing had been uploaded yet: GitHub Desktop had created a separate, empty repository in a `Limitless Calculus` folder inside the project. That folder was left out of the project's saved files.
+
+## 12. Upload to GitHub (2026-12-12)
+
+**Prompt:**
+
+> finished github
+
+**What we achieved:** Confirmed the site is on GitHub at https://github.com/bf2598/limitless-calculus, with the `main` branch matching the local copy. The empty `Limitless Calculus` folder is gone, and the user removed `.gitignore` in a commit of their own.
