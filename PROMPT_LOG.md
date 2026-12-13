@@ -71,3 +71,11 @@
 > Yes, merge it
 
 **What we achieved:** Committed the footer email fix and merged `fix/footer-email` into `main`, so `main` now has the correct address. Nothing has been uploaded to GitHub yet.
+
+## 10. Connect GitHub (2026-12-12)
+
+**Prompt:**
+
+> https://github.com/bf2598/limitless-calculus.git
+
+**What we achieved:** Connected the project to its public GitHub repository, ready to upload the `main` branch there.
