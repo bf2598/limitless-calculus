@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Limitless | A Student's Guide to Calculus</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo">&infin; Limitless</a>
+      <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="concepts.html">Concepts</a>
+        <a href="practice.html">Practice</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container two-col">
+      <div>
+        <p class="label">A student's guide to calculus</p>
+        <h1>Calculus is the math of <em>change</em>.</h1>
+        <p>How fast is something moving right now? How much has piled up over time? Calculus answers both. This site goes through the basics one idea at a time.</p>
+        <a href="concepts.html" class="btn">Start learning</a>
+        <a href="practice.html" class="btn btn-light">Practice problems</a>
+      </div>
+      <figure>
+        <img src="images/graph.jpg" alt="Graph of the area between y = 4 - x squared and y = x squared - 2x">
+        <figcaption>The area between two curves, found with an integral.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="container section">
+    <h2>The three big ideas</h2>
+    <p>Pretty much everything in Calc 1 comes back to these three.</p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>1. Limits</h3>
+        <p>The value a function gets close to as x gets close to some number.</p>
+        <p class="formula">As x &rarr; 2, &nbsp;x + 3 &rarr; 5</p>
+      </div>
+      <div class="card">
+        <h3>2. Derivatives</h3>
+        <p>How fast something is changing. On a graph, it's the slope.</p>
+        <p class="formula">f(x) = x<sup>2</sup> &rarr; f'(x) = 2x</p>
+      </div>
+      <div class="card">
+        <h3>3. Integrals</h3>
+        <p>Adding things up. On a graph, it's the area under the curve.</p>
+        <p class="formula">&int; 2x dx = x<sup>2</sup> + C</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="container section">
+      <h2>Calculus is everywhere</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Physics</h3>
+          <p>Speed is the derivative of position. It tells you how fast something is moving at any moment.</p>
+        </div>
+        <div class="card">
+          <h3>Medicine</h3>
+          <p>Doctors use it to figure out how fast medicine leaves the body.</p>
+        </div>
+        <div class="card">
+          <h3>Economics</h3>
+          <p>Businesses use derivatives to find how much one more product costs to make.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container section two-col">
+    <img src="images/heart.jpg" alt="A heart shape drawn on a graph with math equations">
+    <div>
+      <h2>Math can even draw a heart</h2>
+      <p>This heart comes from two equations that use sine and cosine:</p>
+      <p class="formula">x = 16 sin<sup>3</sup>t<br>y = 13 cos t &minus; 5 cos 2t &minus; 2 cos 3t &minus; cos 4t</p>
+      <p>As t goes from 0 to 2&pi;, the point (x, y) traces out the whole heart. Try typing it into Desmos!</p>
+    </div>
+  </section>
+
+  <section class="container section two-col">
+    <div id="bell-text">
+      <h2>It goes on forever, but the area doesn't</h2>
+      <p>This is called the Gaussian integral. It finds the area under y = e<sup>&minus;x<sup>2</sup></sup>, a curve shaped like a bell.</p>
+      <p>The curve stretches forever in both directions and never touches the x-axis. But it gets close to zero so fast that the total area is just &radic;&pi;, or about 1.77.</p>
+      <p>The same bell shape shows up in statistics, in things like heights and test scores.</p>
+    </div>
+    <img id="bell-img" src="images/integral.jpg" alt="The integral of e to the negative x squared, from negative infinity to infinity, equals the square root of pi">
+  </section>
+
+  <section class="container">
+    <div class="cta">
+      <h2>Ready to test yourself?</h2>
+      <p>Try some practice problems on limits, derivatives and integrals.</p>
+      <a href="practice.html" class="btn btn-light">Go to practice</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p><strong>&infin; Limitless</strong> &middot; A student-made guide to calculus</p>
+      <p>Contact: <a href="mailto:bf2598@nyu.edu">bf2598@nyu.edu</a> &middot; &copy; <span class="year">2026</span></p>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+
+</body>
+</html>

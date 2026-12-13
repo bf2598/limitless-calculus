@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Concepts | Limitless</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="logo">&infin; Limitless</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="concepts.html" class="active">Concepts</a>
+        <a href="practice.html">Practice</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="container">
+      <p class="label">Concepts</p>
+      <h1>The basics, explained simply</h1>
+      <p>Each idea in plain words, with examples you can work through step by step.</p>
+    </div>
+  </section>
+
+  <main class="container narrow">
+    <section class="section">
+      <h2>1. Limits</h2>
+      <p>A limit asks: as x gets closer and closer to a number, what does the function get close to?</p>
+      <p>Most of the time you can just plug the number in. If you get 0 over 0, simplify first.</p>
+
+      <div class="example">
+        <h3>Example: plug it in</h3>
+        <p>What does x<sup>2</sup> &minus; 3 get close to as x &rarr; 4?</p>
+        <ol class="steps">
+          <li>Nothing goes wrong at x = 4, so plug it in: 4<sup>2</sup> &minus; 3</li>
+          <li>16 &minus; 3 = <strong>13</strong></li>
+        </ol>
+      </div>
+
+      <div class="example">
+        <h3>Example: simplify first</h3>
+        <p>What does <span class="frac"><span>x<sup>2</sup> + x &minus; 6</span><span>x &minus; 2</span></span> get close to as x &rarr; 2?</p>
+        <ol class="steps">
+          <li>Plugging in 2 gives 0 over 0, so we need to simplify.</li>
+          <li>Factor the top: x<sup>2</sup> + x &minus; 6 = (x + 3)(x &minus; 2)</li>
+          <li>Cancel the (x &minus; 2) on the top and bottom. That leaves x + 3.</li>
+          <li>Now plug in 2: 2 + 3 = <strong>5</strong></li>
+          <li>Check with numbers close to 2: x = 1.99 gives 4.99, and x = 2.01 gives 5.01.</li>
+        </ol>
+      </div>
+    </section>
+    <section class="section">
+      <h2>2. Derivatives</h2>
+      <p>A derivative tells you how fast something is changing at one point. On a graph, it's the slope of the tangent line (the line that just touches the curve).</p>
+
+      <div class="example">
+        <h3>Example: find a slope</h3>
+        <p>What is the slope of f(x) = x<sup>3</sup> at x = 2?</p>
+        <ol class="steps">
+          <li>Bring the power down and subtract 1 from it: f'(x) = 3x<sup>2</sup></li>
+          <li>Plug in x = 2: 3(2)<sup>2</sup> = 3 &times; 4</li>
+          <li>The slope is <strong>12</strong>, so the curve is climbing steeply there.</li>
+        </ol>
+      </div>
+
+      <div class="example">
+        <h3>Example: how fast is it going?</h3>
+        <p>A ball rolls down a hill. After t seconds it has gone 3t<sup>2</sup> feet. How fast is it going at 2 seconds?</p>
+        <ol class="steps">
+          <li>Speed is the derivative of distance.</li>
+          <li>The derivative of 3t<sup>2</sup> is 6t.</li>
+          <li>Plug in t = 2: 6 &times; 2 = <strong>12 feet per second</strong></li>
+        </ol>
+      </div>
+
+      <h3>Derivative rules</h3>
+      <table>
+        <tr><th>Rule</th><th>How it works</th><th>Example</th></tr>
+        <tr><td>Power rule</td><td>Bring the power down, subtract 1</td><td>x<sup>5</sup> &rarr; 5x<sup>4</sup></td></tr>
+        <tr><td>Constant</td><td>A plain number becomes 0</td><td>12 &rarr; 0</td></tr>
+        <tr><td>Number in front</td><td>Keep it and multiply</td><td>4x<sup>3</sup> &rarr; 12x<sup>2</sup></td></tr>
+        <tr><td>Sum</td><td>Do each part separately</td><td>x<sup>3</sup> + 6x &rarr; 3x<sup>2</sup> + 6</td></tr>
+      </table>
+    </section>
+    <section class="section">
+      <h2>3. Integrals</h2>
+      <p>An integral is a derivative backwards. It also gives you the area under a curve.</p>
+      <p>To integrate, add 1 to the power, then divide by the new power.</p>
+      <p>Then add + C. It stands for a plain number, because plain numbers disappear when you take a derivative and we can't tell what it was.</p>
+
+      <div class="example">
+        <h3>Example: integrate and check</h3>
+        <p>Find &int; 6x<sup>2</sup> dx.</p>
+        <ol class="steps">
+          <li>Add 1 to the power: x<sup>2</sup> becomes x<sup>3</sup></li>
+          <li>Divide by the new power: <span class="frac"><span>6x<sup>3</sup></span><span>3</span></span> = 2x<sup>3</sup></li>
+          <li>Add the constant: <strong>2x<sup>3</sup> + C</strong></li>
+          <li>Check by going backwards: the derivative of 2x<sup>3</sup> + C is 6x<sup>2</sup>. It matches!</li>
+        </ol>
+      </div>
+
+      <h3>Finding an area</h3>
+      <p>To get the area between two x values, integrate, plug in both numbers, then subtract. This is called the Fundamental Theorem of Calculus:</p>
+      <img src="images/calc1.jpg" class="small-img" alt="The Fundamental Theorem of Calculus: the integral of f(x) from a to b equals F(b) minus F(a)">
+
+      <div class="example">
+        <h3>Example: area under a curve</h3>
+        <p>Find the area under y = x<sup>2</sup> from 0 to 3.</p>
+        <ol class="steps">
+          <li>The integral of x<sup>2</sup> is <span class="frac"><span>x<sup>3</sup></span><span>3</span></span>. The + C cancels when you subtract, so you can leave it out.</li>
+          <li>Plug in 3: <span class="frac"><span>27</span><span>3</span></span> = 9</li>
+          <li>Plug in 0: <span class="frac"><span>0</span><span>3</span></span> = 0</li>
+          <li>Subtract: 9 &minus; 0 = <strong>9</strong></li>
+        </ol>
+      </div>
+    </section>
+    <a href="practice.html" class="btn">Try practice problems</a>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>&infin; Limitless</strong> &middot; A student-made guide to calculus</p>
+      <p>Contact: <a href="mailto:bf2598@nyu.edu">bf2598@nyu.edu</a> &middot; &copy; <span class="year">2026</span></p>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+
+</body>
+</html>

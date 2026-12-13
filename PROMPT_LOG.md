@@ -1,0 +1,57 @@
+# Prompt Log
+
+## 1. Project setup (2026-12-12)
+
+**Prompt:**
+
+> Create a CLAUDE.md file in this folder with these rules: (1) Keep a PROMPT_LOG.md file, and after every prompt I give you, update it with the prompt text and a brief explanation of what we achieved. (2) Keep a FEATURES.md file, and every time we finish a component, update it with a checkmark and a brief description of how it works. (3) When I say we're done, generate a professional README.md with a 'Getting Started' section, a full feature list, and a project summary. Then read my site files. This site was hand-coded by me, so create FEATURES.md listing the existing features as hand-built, and log everything we add from now on as AI-assisted.
+
+**What we achieved:** Created `CLAUDE.md` with the project rules, read all the site code, and listed the existing features in `FEATURES.md` as hand-built. Found that `concepts.html` and `practice.html` are cut off at the end and recorded that under Known issues. No site code was changed.
+
+## 2. Rebuild the missing page endings (2026-12-12)
+
+**Prompt:**
+
+> Yes, rebuild them
+
+**What we achieved:** Finished the Integrals lesson in `concepts.html` and restored the missing footer and script tags on `concepts.html` and `practice.html`. All the existing hand-written code was kept as it was. Tested both pages in a browser: the show/hide answers button, back-to-top button and footer year work. Logged the additions as AI-assisted in `FEATURES.md`.
+
+## 3. Add the Gaussian integral to Home (2026-12-12)
+
+**Prompt:**
+
+> on the index.html add the integral.jpg and create a description for it. Use jquery to enhance it.
+
+**What we achieved:** Added a section to `index.html` with `integral.jpg` and a description of the Gaussian integral. Used jQuery to fade the image in on scroll and to add a slider that shows the area under the curve approaching √π. Tested it in a browser at desktop and mobile sizes.
+
+## 4. New examples on Concepts (2026-12-12)
+
+**Prompt:**
+
+> on the concepts.html enhance and change the derivatives. limits and integrals examples
+
+**What we achieved:** Replaced the examples in `concepts.html` with six new worked examples, two per topic, and updated the examples in the derivative rules table. Used jQuery to reveal each example one step at a time. Tested every example in a browser, and checked the layout at desktop and mobile sizes.
+
+## 5. Check GitHub (2026-12-12)
+
+**Prompt:**
+
+> make sure grubhit is on
+
+**What we achieved:** Read "grubhit" as GitHub and checked the setup. GitHub isn't connected yet: the project isn't a Git repository and has no GitHub remote. Nothing was changed; next steps are waiting on the user.
+
+## 6. Set up Git (2026-12-12)
+
+**Prompt:**
+
+> Yes, set up Git
+
+**What we achieved:** Turned the project folder into a Git repository with a `main` branch, added a `.gitignore` for macOS system files, and prepared all the project files for the first commit. The commit itself is waiting for the name and email the user wants on it.
+
+## 7. First commit (2026-12-12)
+
+**Prompt:**
+
+> brf2598@nyu.edu
+
+**What we achieved:** Set this email for the project's Git commits, with `brf2598` as the name, and saved the first version of the site on the `main` branch. Nothing has been uploaded to GitHub yet.
