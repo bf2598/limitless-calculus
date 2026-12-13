@@ -55,3 +55,19 @@
 > brf2598@nyu.edu
 
 **What we achieved:** Set this email for the project's Git commits, with `brf2598` as the name, and saved the first version of the site on the `main` branch. Nothing has been uploaded to GitHub yet.
+
+## 8. Correct the contact email (2026-12-12)
+
+**Prompt:**
+
+> brf2598@nyu.edu
+
+**What we achieved:** Confirmed the correct email and fixed the typo in the footer (`bf2598` is now `brf2598`) on all three pages, in both the visible text and the email link. The change is on the `fix/footer-email` branch.
+
+## 9. Merge the email fix (2026-12-12)
+
+**Prompt:**
+
+> Yes, merge it
+
+**What we achieved:** Committed the footer email fix and merged `fix/footer-email` into `main`, so `main` now has the correct address. Nothing has been uploaded to GitHub yet.
