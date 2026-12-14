@@ -111,3 +111,11 @@
 > ill do it myself
 
 **What we achieved:** The user chose to remove the extra `limitless-calculus-final` folder themselves. No files were changed apart from this log.
+
+## 15. Cleanup confirmed (2026-12-14)
+
+**Prompt:**
+
+> done
+
+**What we achieved:** Confirmed the extra `limitless-calculus-final` folder is gone. The prompt log updates since the site went live are saved locally and waiting to be pushed to GitHub.
