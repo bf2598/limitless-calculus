@@ -4,9 +4,15 @@ Limitless is a three-page website that teaches the basics of Calculus 1 (limits,
 
 It's built with plain HTML, CSS and jQuery, with no build step or framework, and works on desktop and mobile.
 
+**Live site:** <https://bf2598.github.io/limitless-calculus/>
+
 ## Getting Started
 
 ### View the site
+
+The quickest way is to visit the [live site](https://bf2598.github.io/limitless-calculus/), which is hosted free on GitHub Pages.
+
+### Run it on your computer
 
 You only need a web browser. Download or clone the project, then open `index.html`.
 
@@ -87,5 +93,7 @@ The original site was hand-built, including the layout, styling, Home page, less
 [FEATURES.md](FEATURES.md) shows exactly which parts are which, and [PROMPT_LOG.md](PROMPT_LOG.md) records every AI-assisted change.
 
 **Built with:** HTML5, CSS3, JavaScript, [jQuery 3.7.1](https://jquery.com), and [Google Fonts](https://fonts.google.com) (Fraunces and Inter).
+
+**Hosting:** [GitHub Pages](https://pages.github.com), published from the `main` branch.
 
 **Contact:** [brf2598@nyu.edu](mailto:brf2598@nyu.edu)

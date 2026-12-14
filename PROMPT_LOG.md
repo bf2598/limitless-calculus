@@ -119,3 +119,11 @@
 > done
 
 **What we achieved:** Confirmed the extra `limitless-calculus-final` folder is gone. The prompt log updates since the site went live are saved locally and waiting to be pushed to GitHub.
+
+## 16. Project complete (2026-12-14)
+
+**Prompt:**
+
+> WE'RE DONE DONE now
+
+**What we achieved:** Finished the project. Updated `README.md` with the live site link and GitHub Pages hosting details, alongside its Getting Started section, full feature list and project summary. All work is saved; the latest README and log updates are waiting to be pushed to GitHub.
