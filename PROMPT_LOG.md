@@ -103,3 +103,11 @@
 > i just finished github
 
 **What we achieved:** Confirmed the site is live on GitHub Pages at https://bf2598.github.io/limitless-calculus/ and tested it in a browser: the area slider, step-by-step examples, show/hide answers and footer email all work. Found a `limitless-calculus-final` folder inside the project. It's an extra copy downloaded from GitHub, identical to the project files, so it was left out of the project's saved files.
+
+## 14. Cleanup left to the user (2026-12-14)
+
+**Prompt:**
+
+> ill do it myself
+
+**What we achieved:** The user chose to remove the extra `limitless-calculus-final` folder themselves. No files were changed apart from this log.
