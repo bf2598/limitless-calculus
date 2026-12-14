@@ -95,3 +95,11 @@
 > finished github
 
 **What we achieved:** Confirmed the site is on GitHub at https://github.com/bf2598/limitless-calculus, with the `main` branch matching the local copy. The empty `Limitless Calculus` folder is gone, and the user removed `.gitignore` in a commit of their own.
+
+## 13. Site goes live (2026-12-14)
+
+**Prompt:**
+
+> i just finished github
+
+**What we achieved:** Confirmed the site is live on GitHub Pages at https://bf2598.github.io/limitless-calculus/ and tested it in a browser: the area slider, step-by-step examples, show/hide answers and footer email all work. Found a `limitless-calculus-final` folder inside the project. It's an extra copy downloaded from GitHub, identical to the project files, so it was left out of the project's saved files.
